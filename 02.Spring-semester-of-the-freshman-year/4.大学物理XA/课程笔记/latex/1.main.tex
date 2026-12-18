@@ -104,6 +104,12 @@
 \setlength{\parskip}{0.8ex}
 \setlength{\tabcolsep}{4pt}
 
+% ======================== 数学模式里的中文 ========================
+% $\text{浮}$ 这类下标：amsmath 的 \text 用的是 \setmainfont 的西文字体（Times New Roman），
+% 没有汉字字形，编译日志报 Missing character、PDF 里直接空白。这里让 \text 里的正文走宋体。
+\let\origtext\text
+\renewcommand{\text}[1]{\origtext{\CJKfamily{zhsong}#1}}
+
 % ======================== 自定义快捷命令 ========================
 % 高亮核心公式框
 \newcommand{\keyformula}[1]{%
@@ -168,6 +174,14 @@
   \fi
 }
 \makeatother
+
+% ======================== 章/篇标题中文化 ========================
+% 本机 ctex 与 titlesec 同时使用时中文标题名不生效（ctexset 的 chapter/name 键根本未加载），
+% 章页会印出英文 Chapter 1、篇页会叠一行 Part I，这里直接用 titlesec 接管；
+% \thepart 置空，避免目录里再出现一份多余的罗马数字
+\renewcommand{\thepart}{}
+\titleformat{\part}[display]{\centering\normalfont\huge\bfseries}{}{0pt}{}
+\titleformat{\chapter}[display]{\normalfont\huge\bfseries}{\large 第\thechapter{}章}{20pt}{\Huge\bfseries}
 
 % ======================== 目录深度关键配置（开启五级显示） ========================
 \setcounter{secnumdepth}{5}   % 正文允许编号到第5级标题

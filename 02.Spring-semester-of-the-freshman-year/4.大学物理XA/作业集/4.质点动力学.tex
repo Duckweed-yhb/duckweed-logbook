@@ -1,8 +1,8 @@
 % !TeX root = main.tex
 % 第二章 质点动力学习题解答 子文件
 % solution 环境在主文档main.tex中定义，本子文件不再重复定义
-\section{质点动力学习题解答}
-\subsection{喷气式飞机引擎推力}
+\chapter{质点动力学习题解答}
+\section{喷气式飞机引擎推力}
 某喷气式飞机以 $200\ \mathrm{m\cdot s^{-1}}$ 的速度在空中飞行，引擎每秒吸入 $50\ \mathrm{kg}$ 的空气与 $2\ \mathrm{kg\cdot s^{-1}}$ 的燃料混合燃烧，燃烧后的气体相对飞机以 $400\ \mathrm{m\cdot s^{-1}}$ 的速度向后喷出，试求该喷气式飞机引擎的推力。
 \begin{solution}
 取匀速飞行的飞机为惯性参考系，取 $\Delta t=1\ \mathrm{s}$。
@@ -22,7 +22,7 @@ $F$ 为引擎对气体的作用力，负号表示方向向后；根据牛顿第�
 \boxed{F_\text{推}=30800\ \mathrm{N}=3.08\times 10^4\ \mathrm{N}}
 \]
 \end{solution}
-\subsection{挖去方块平板质心（负质量法）}
+\section{挖去方块平板质心（负质量法）}
 一块边长 $L=6\ \mathrm{m}$ 的均匀方形平板，其一边被剪去边长 $d=2\ \mathrm{m}$ 的一块。被剪去一块的中心位于 $x=2\ \mathrm{m},\ y=0$ 处，完整平板中心在 $x=0,\ y=0$ 处，求平板剩余部分的质心位置。
 \begin{solution}
 设面密度为 $\sigma$。
@@ -44,7 +44,7 @@ x_c=\frac{-2\times 4}{36-4}=\frac{-8}{32}=-0.25\ \mathrm{m},\quad y_c=0
 \boxed{(x_c,\,y_c)=(-0.25\ \mathrm{m},\ 0)}
 \]
 \end{solution}
-\subsection{蓄水池抽水做功与抽水时间}
+\section{蓄水池抽水做功与抽水时间}
 一长方体蓄水池，底面积 $S=50\ \mathrm{m^2}$，贮水深度 $h_1=1.5\ \mathrm{m}$。假定水平面距离地面的高度为 $h_2=5\ \mathrm{m}$。问要将这池水全部抽到地面上来，抽水机需做功多少？若抽水机的效率为 $80\%$，输入功率为 $P=35\ \mathrm{kW}$，则抽完这池水需要多长时间？
 \begin{solution}
 水总质量：$m=\rho S h_1$，水的重心初始高度：$h_c=h_2-\dfrac{h_1}{2}$。
@@ -68,7 +68,7 @@ t=\frac{3.18375\times 10^6}{0.8\times 35\times 10^3}\approx 113.7\ \mathrm{s}
 \boxed{W_\text{有}=3.18\times 10^6\ \mathrm{J},\quad t\approx 114\ \mathrm{s}}
 \]
 \end{solution}
-\subsection{变力拉力做功（积分法）}
+\section{变力拉力做功（积分法）}
 用一变力 $F_\mathrm{T}=10\sin\alpha\ (\mathrm{N})$ 通过轻绳和轻滑轮将一物体从 A 处（$\alpha_1=30^\circ$）拉到 B 处（$\alpha_2=60^\circ$）。设 $h=2\ \mathrm{m}$，用积分法求拉力 $F_\mathrm{T}$ 在此过程中对物体所做的功。
 \begin{solution}
 几何关系：绳长 $l=\dfrac{h}{\sin\alpha}$，物体移动对应绳长缩短
@@ -93,7 +93,7 @@ W=20\left(\ln\frac{\sqrt{3}}{2}-\ln\frac12\right)=20\ln\sqrt{3}=10\ln 3 \approx 
 \boxed{W=10\ln 3 \approx 11.0\ \mathrm{J}}
 \]
 \end{solution}
-\subsection{蒸汽打桩机（变阻力+完全非弹性碰撞）}
+\section{蒸汽打桩机（变阻力+完全非弹性碰撞）}
 铁塔高 $40\ \mathrm{m}$，锤的质量 $M=10\ \mathrm{t}$。现将长达 $38.5\ \mathrm{m}$ 的钢筋混凝土桩打入地层，已知桩的质量为 $m=24\ \mathrm{t}$，横截面积为 $0.25\ \mathrm{m^2}$ 的正方形，桩的侧面单位面积所受泥土的阻力为 $F_r=2.65\times 10^4\ \mathrm{N\cdot m^{-2}}$。
 \begin{enumerate}
     \item 靠桩自重能下沉多深？
@@ -131,7 +131,7 @@ v_\text{共}=\frac{M}{M+m}\sqrt{2gh}
 \boxed{s_0\approx 8.88\ \mathrm{m},\quad \Delta s\approx 0.20\ \mathrm{m}}
 \]
 \end{solution}
-\subsection{旋转匀质绳的内部张力}
+\section{旋转匀质绳的内部张力}
 一条质量为 $m$ 且分布均匀的绳子，长度为 $L$，一端拴在转轴上，并以恒定角速度 $\omega$ 在水平面上旋转，设转动过程中绳子始终伸直，且忽略重力与空气阻力，求距转轴为 $r$（$r<L$）处绳中的张力。
 \begin{solution}
 线密度 $\lambda = \dfrac{m}{L}$。
@@ -148,7 +148,7 @@ T(r) = \lambda \omega^2 \cdot \frac{x^2}{2}\bigg|_{r}^{L}
 \boxed{T(r) = \frac{m\omega^2}{2L}\left(L^2-r^2\right)}
 \]
 \end{solution}
-\subsection{匀质细棒浸入液体下落（动能定理）}
+\section{匀质细棒浸入液体下落（动能定理）}
 在密度为 $\rho_1$ 的液体上方悬一长为 $l$，密度为 $\rho_2$ 的均匀细棒，棒的 $B$ 端刚好和液面接触。今剪断细绳，设棒只在浮力和重力作用下下沉，
 \begin{enumerate}
   \item 棒刚好全部浸入液体时的速度；
@@ -214,7 +214,7 @@ mg\cdot \frac{x_0}{2} - \int_{0}^{x_0}\rho_1 g S x dx = \frac12 m v_\text{max}^2
 \]
 \end{enumerate}
 \end{solution}
-\subsection{F‑t图像 动量定理求7s末速度、坐标}
+\section{F‑t图像 动量定理求7s末速度、坐标}
 一质点沿 $x$ 轴运动，其所受的力如题图所示，设 $t=0$ 时，$v_0=5\ \mathrm{m\cdot s^{-1}}$，$x_0=2\ \mathrm{m}$，质点质量 $m=1\ \mathrm{kg}$，试求该质点 $7\ \mathrm{s}$ 末的速度和坐标。
 \begin{solution}
 动量定理：$\displaystyle \int_{0}^{t} F\,dt = m(v-v_0)$，$F$‑$t$ 图像面积为冲量。
@@ -264,7 +264,7 @@ x_7 = x_5+\int_{5}^{7} v_2(t')dt' =\frac{418}{3}\approx 139.33\ \mathrm{m}
 \boxed{v_7=40\ \mathrm{m\cdot s^{-1}},\quad x_7=\frac{418}{3}\approx 139.33\ \mathrm{m}}
 \]
 \end{solution}
-\subsection{连接体，绳子绷紧后C开始运动（动量守恒）}
+\section{连接体，绳子绷紧后C开始运动（动量守恒）}
 三物体质量都为 $m$，B 和 C 紧靠在一起放在光滑的水平面上，二者间连有一段长为 $0.4\ \mathrm{m}$ 的绳子，B 的另一侧的绳子通过滑轮和物体 A 相连，若滑轮和绳子质量不计，滑轮轴上摩擦也不计，绳长一定，问 A，B 开始运动后，经多少时间 C 也开始运动？运动速度为多少？
 \begin{solution}
 第一阶段：A、B 一起匀加速，C 静止，位移 $s=0.4\ \mathrm{m}$。
@@ -291,7 +291,7 @@ v_0 = a t = \sqrt{2 a s} = \sqrt{2\cdot \frac{g}{2}\cdot 0.4}=\sqrt{0.4g}
 \boxed{v = \frac{2}{3}\sqrt{0.4g}\approx 1.32\ \mathrm{m\cdot s^{-1}}}
 \]
 \end{solution}
-\subsection{浮吊水平移动（水平方向质心守恒）}
+\section{浮吊水平移动（水平方向质心守恒）}
 浮吊，质量为 $m'=2\times 10^4\ \mathrm{kg}$，由岸上吊起质量 $m=2\times 10^3\ \mathrm{kg}$ 的重物后，再将吊杆与竖直方向的夹角 $\theta$ 由 $60^\circ$ 转到 $30^\circ$。设杆长 $l=8\ \mathrm{m}$，水的阻力和杆重忽略不计。求浮吊在水平方向移动的距离。
 \begin{solution}
 系统水平方向不受外力，水平质心坐标保持不变。
@@ -314,6 +314,7 @@ s=\frac{2\times10^3 \times 8 (\sqrt{3}-1)}{2(2\times10^4+2\times10^3)}
 =\frac{8(\sqrt{3}-1)}{22}\approx 0.266\ \mathrm{m}
 \]
 \[
-\boxed{s\approx 0.266\ \mathrm{m}，浮吊向岸边移动约0.266\ \mathrm{m}}
+\boxed{s\approx 0.266\ \mathrm{m}}
 \]
+即浮吊向岸边移动约 $0.266\ \mathrm{m}$。
 \end{solution}

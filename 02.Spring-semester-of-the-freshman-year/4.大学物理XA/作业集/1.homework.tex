@@ -1,4 +1,4 @@
-% 大学物理核心公式与考点汇总 - XeLaTeX无错优化版（支持五级标题TOC）
+% 大学物理课后作业习题集 - XeLaTeX无错优化版（支持五级标题TOC）
 % 层级：chapter(1) > section(2) > subsection(3) > subsubsection(4) > subsubsubsection(5)
 % 编号示例：1.1.1.1.1，适配MiKTeX/TeXLive Windows
 \documentclass[12pt,a4paper,oneside]{report}
@@ -29,7 +29,7 @@
 \usetikzlibrary{decorations.pathmorphing} % 修复snake波浪线报错
 % 超链接顺序规范【hypcap必须在hyperref之后加载】
 \usepackage[
-    bookmarks=true,bookmarksdepth=5,unicode=true,colorlinks=true,
+    bookmarks=true,bookmarksdepth=3,unicode=true,colorlinks=true,
     linkcolor=mainblue,citecolor=mainblue,urlcolor=mainblue,
     pdfborder={0 0 0}
 ]{hyperref}
@@ -50,18 +50,24 @@
 % 页眉页脚全局样式
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\color{mainblue}\bfseries\small 大学物理核心公式与考点汇总}
+\fancyhead[L]{\color{mainblue}\bfseries\small 大学物理课后作业习题集}
 \fancyhead[R]{\color{mainblue}\thepage}
 \renewcommand{\headrulewidth}{0.5pt}
 \renewcommand{\headrule}{\color{mainblue}\hrule width\headwidth height\headrulewidth}
 % 第一章首页plain页眉统一
 \fancypagestyle{plain}{
     \fancyhf{}
-    \fancyhead[L]{\color{mainblue}\bfseries\small 大学物理核心公式与考点汇总}
+    \fancyhead[L]{\color{mainblue}\bfseries\small 大学物理课后作业习题集}
     \fancyhead[R]{\color{mainblue}\thepage}
     \renewcommand{\headrulewidth}{0.5pt}
     \renewcommand{\footrulewidth}{0pt}
 }
+% 章/篇标题中文化：本机 ctex 与 titlesec 同时使用时中文标题名不生效（chapter/name 键根本未加载，
+% 章页会印出英文 Chapter 1、篇页会叠一行 Part I），直接用 titlesec 接管；
+% \thepart 置空，避免目录里再出现一份多余的罗马数字
+\renewcommand{\thepart}{}
+\titleformat{\part}[display]{\centering\normalfont\huge\bfseries}{}{0pt}{}
+\titleformat{\chapter}[display]{\normalfont\huge\bfseries}{\large 第\thechapter{}章}{20pt}{\Huge\bfseries}
 % 各级标题垂直间距紧凑优化（新增五级标题间距，titlesec接管全部间距）
 \titlespacing*{\section}{0pt}{6pt plus 2pt minus 2pt}{3pt plus 2pt minus 2pt}
 \titlespacing*{\subsection}{0pt}{4pt plus 2pt minus 2pt}{2pt plus 2pt minus 2pt}
@@ -94,6 +100,11 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.8ex}
 \setlength{\tabcolsep}{4pt}
+% ======================== 数学模式里的中文 ========================
+% $\text{浮}$ 这类下标：amsmath 的 \text 用的是 \setmainfont 的西文字体（Times New Roman），
+% 没有汉字字形，编译日志报 Missing character、PDF 里直接空白。这里让 \text 里的正文走宋体。
+\let\origtext\text
+\renewcommand{\text}[1]{\origtext{\CJKfamily{zhsong}#1}}
 % ======================== 【缺失定义，子文件依赖，新增】 ========================
 % solution 解题环境，子文件大量 \begin{solution}
 \newenvironment{solution}{\par\noindent\textbf{解：}\ignorespaces}{\par}
@@ -159,8 +170,8 @@
 }
 \makeatother
 % ======================== 目录深度关键配置（开启五级显示） ========================
-\setcounter{secnumdepth}{5}   % 正文允许编号到第5级标题
-\setcounter{tocdepth}{5}     % 目录TOC渲染显示到第5级标题
+\setcounter{secnumdepth}{3}   % 正文编号到三级（章/节/小节）；\paragraph 不编号
+\setcounter{tocdepth}{1}     % 目录到「节」一级（篇 + 章 + 节），实测 98 页的书目录 4 页
 % ======================== 文档入口 ========================
 \begin{document}
 % 封面页
