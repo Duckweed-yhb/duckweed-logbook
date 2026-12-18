@@ -28,7 +28,7 @@
 | `课程笔记/latex/` | 🟡 个人产出 | 6 个 tex（`0.样式` / `1.main` / `2.cover` / `3.introduction` / `4.misc` / `5.web`）；编译成品在 `pdf/网络安全攻防竞赛实践课程笔记.pdf` |
 | `课程笔记/图片/` | 🔵 素材 | 笔记用图（`4.1.png`） |
 | `课程笔记/随附文档/` | 🔵 素材 | 工具教程：`Burpsuite简单使用.docx`、`Hackbar插件.docx` |
-| `作业/{crypto,misc,pwn,reverse,web}/` | 🟡 个人产出 | **5 个分类的 Writeup 工程**：每类 `wp.tex` + `wp.pdf` + 题图（图引用：crypto 4 / misc 18 / pwn 15 / reverse 13 / web 23 处，各自 `graphicx` 已加载 ✅）+ 题目附件（`.tar.gz` / `.zip` / `chal` 可执行 / `.wav` / `.jpg` 等） |
+| `作业集/{crypto,misc,pwn,reverse,web}/` | 🟡 个人产出 | **5 个分类的 Writeup 工程**：每类 `wp.tex` + `wp.pdf` + 题图（图引用：crypto 4 / misc 18 / pwn 15 / reverse 13 / web 23 处，各自 `graphicx` 已加载 ✅）+ 题目附件（`.tar.gz` / `.zip` / `chal` 可执行 / `.wav` / `.jpg` 等） |
 | `课件/Crypto/` | 🔵 课件 | 4 个 Crypto 题（SBox- / RBG+ / polyLFSR_gf3 / Curve-01），每个含 `challenge/` 原始题目 + 本人 `solve.py` + `Writeup.md` |
 | `CTF校内赛/` | 🟡 个人产出 | `Crypto/primeRSA`（chall/output/solve）+ `Misc/AuditAgent`（含 skills 与 Dockerfile）+ `wp/wp.tex`+`wp.pdf` |
 | `misc/常见编码-例题/` | 🔵 素材 | 编码例题附件 |
@@ -39,7 +39,7 @@
 1. **`笔记/` → `课程笔记/`**：tex 与 pdf 进 `latex/`，图进 `图片/`，2 份 docx 工具教程进 `随附文档/`（不再与 tex 混在一层）。
 2. **清掉 2 个不该进仓库的目录**：`.vscode/`（编辑器配置）、`作业/misc/习题-一眼丁真鉴定为典/丁真/__MACOSX/`（macOS 压缩残留）→ 留存区。
 3. **校验结果**：主文档 `\input` 无断链 ✅；5 个作业 writeup 的 `graphicx` 全部已加载、图引用全部指向各自目录 ✅（这些工程本来就没问题，不需要修）。
-4. **未做**：`CTF校内赛/` 与 `作业/` 里的题目附件（`.tar.gz`/`.zip`）未解压整理 —— 它们是题目原件，解压反而会破坏"原样交付"的可核对性。
+4. **未做**：`CTF校内赛/` 与 `作业集/` 里的题目附件（`.tar.gz`/`.zip`）未解压整理 —— 它们是题目原件，解压反而会破坏"原样交付"的可核对性。
 
 
 ## ✍️ 我的学习备注
